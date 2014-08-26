@@ -42,6 +42,9 @@ So let's say you are done coding your project so now you want to save it. So sim
 
 Next press ok and your project will save.
 
+###Gain Authorization
+In order for your app to properly function you must authorize this. To do this go to Run > then click any function that is listed. In the dialog that opens up click continue. In the Google window that opens after that you will have to click accept. Then you are good to go
+
 ###Deploying
 So once you have saved your code and looked it over for bugs, you are now ready to deploy it! On the taskbar click the 'Deploy as web app...' button that looks like ![](http://i.imgur.com/32kPJyw.png). Once that is clicked a dialog will open. In project version box click 'Save New Version' **_Everytime you change your code for debugging or upgrading the version must be changed. This will be shown latter_** The 'Execute this app as' box should be set to 'me <your email>'. Lastly the 'Who has access to the app' should be set to  'Anyone, even Anonymous' so that the GroupMe API can send you POST messages since it is not signed in to a Google account (at least I do not think so). Before clicking deploy it should look like this
 
