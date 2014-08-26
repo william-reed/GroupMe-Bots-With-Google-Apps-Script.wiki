@@ -9,6 +9,7 @@ After clicking the previous link you will now be prompted to sign it with your G
 
 ###Create Project
 After signing in you will prompted to select the type of script you would like to create. Click 'Blank Project'
+
 ![](http://i.imgur.com/qeN0WDN.png)
 
 ###Code Away
