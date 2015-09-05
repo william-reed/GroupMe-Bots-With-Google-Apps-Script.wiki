@@ -5,6 +5,9 @@ In keeping with the whole idea of Google Apps Script's being free to host the id
 ### DataMap.gs
 I developed DataMap.gs to save data using a Google Drive spreadsheet in the form that a map generally does it with a Key Value pair (So if you want to save an integer '7' its key could be  'myAge' and the value would be '7'. Sort of like a var and its respective value). 
 
+### List.gs
+Similar to DataMap.gs, List.gs was developed with the same intention of saving data, but this time in a list structure, not a key value pair. No documentation is yet available but it should be simple enough to use after reading through this guide. The [code](https://github.com/wreed12345/GroupMe-Bots-With-Google-Apps-Script/blob/master/Data%20Saving/DataMap%20Saving/List.gs) is here if you want to give it a shot.
+
 ### Set up
 To get your project going with the DataMap.gs file first copy [this code](https://raw.githubusercontent.com/wreed12345/GroupMe-Google-Apps-Script-Examples/master/Data%20Saving/DataMap%20Saving/DataMap.gs) and paste it into a file in your Google Apps Script editor with the file name of 'DataMap.gs'. Then from there you are free to initialize the class and be on your way.
 
